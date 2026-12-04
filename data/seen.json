@@ -1,192 +1,5 @@
 {
-  "pending": [
-    {
-      "job": {
-        "company": "Synopsys",
-        "country_code": "US",
-        "description": "We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow. Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide\u2014and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and start shaping your future today! Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what\u2019s possible, strive for excellence in the value we deliver, and build trust through how we work with one another. We\u2019re creating a culture where people can thrive, bold ideas can grow, and together we can shape what\u2019s next. What You\u2019ll Be Doing: AI based agentic flows, building automation and AI agent deployment on USB design and Verification tasks Explore practical ways to apply AI/LLM concepts to real engineering workflows (e.g., accelerating debug, improving documentation, or enhancing productivity) and communicate ideas clearly to the team. Contribute to the design and implementation of production-quality USB controller IP used by multiple customers, applying strong digital design fundamentals. Work cross-site with a global team participating in meetings to support collaboration and delivery. What You\u2019ll Need: Currently pursuing a Masters in Electrical Engineering, Computer Engineering, Computer Science, or a related field. Strong understanding of digital design fundamentals (e.g., combinational/sequential logic, FSMs, timing concepts). Hands-on experience with Verilog and/or SystemVerilog through coursework, labs, or projects. Basic knowledge of AI/LLMs and the ability to discuss how AI can be applied to real-world engineering problems. Strong problem-solving skills with clear communication and a collaborative, team-first mindset. Comfort working in a fast-paced, quality-focused environment and participating in cross-time-zone collaboration when needed. Key Program Facts: Program Length: 3 months Location: Sunnyvale, California, USA Working Model: On-site Full-Time/Part-Time: Full-Time (FTE schedule during internship) Start Date: May 2027 Equal Opportunity Statement: Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age, color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us. At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability. In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health, wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The base salary range for this role is across the U.S. Base Salary Range: Sunnyvale, California, United States - $0-$0",
-        "location": "Sunnyvale, California, United States",
-        "platform": "TalentBrew",
-        "posted": "2026-12-03",
-        "source_id": "19923",
-        "title": "Summer 2027: ASIC/SoC RTL Design Internship",
-        "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-asic-soc-rtl-design-internship/44408/104115203120"
-      },
-      "key": "f66d35b52391628997bd62f4",
-      "reasons": [
-        "Summer 2027",
-        "asic",
-        "rtl",
-        "systemverilog",
-        "verilog",
-        "synopsys"
-      ],
-      "score": 105
-    },
-    {
-      "job": {
-        "company": "Synopsys",
-        "country_code": "US",
-        "description": "We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow. Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide\u2014and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and start shaping your future today! Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what\u2019s possible, strive for excellence in the value we deliver, and build trust through how we work with one another. We\u2019re creating a culture where people can thrive, bold ideas can grow, and together we can shape what\u2019s next. What You\u2019ll Be Doing: Contribute to FPGA logic synthesis technology within HAPS ProtoCompiler, helping transform large RTL designs into high-performance FPGA prototypes. Write, test, and debug C/C++ code using algorithms and data structures relevant to FPGA logic synthesis. Support research and development efforts that explore, prototype, and integrate AI-enabled capabilities into Synopsys products and workflows. Develop and validate software, scripts, or data workflows that improve automation, engineering efficiency, and AI integration\u2014while following applicable data protection and security requirements. Collaborate with engineers and cross-functional partners to troubleshoot technical challenges, evaluate feature quality/performance/usability, and translate ideas into practical product improvements. What You\u2019ll Need: Currently pursuing a Bachelor\u2019s degree in Computer Engineering, Electrical Engineering, Computer Science, or a related field. Foundational C/C++ programming skills, including the ability to write, test, and debug code (e.g., for data analysis, automation, or AI-related projects). Basic understanding of AI/ML concepts, supported by relevant coursework or academic projects; hands-on exposure to AI technologies is a plus. Basic understanding of Electronic Design Automation (EDA) principles and workflows. Strong analytical mindset, including comfort evaluating results, investigating unexpected outcomes, and applying algorithms and data structures. Clear communication and collaboration skills, with enthusiasm for working across disciplines and locations. Key Program Facts: Program Length: 3-month summer internship program Location: Sunnyvale, California Working Model: Hybrid (3\u20134 days in office) Full-Time/Part-Time: Full-time Start Date: May 2027 Equal Opportunity Statement: Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age, color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us. At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability. In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health, wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The base salary range for this role is across the U.S. Base Salary Range: Sunnyvale, California, United States - $0-$0",
-        "location": "Sunnyvale, California, United States",
-        "platform": "TalentBrew",
-        "posted": "2026-12-02",
-        "source_id": "19943",
-        "title": "Summer 2027: R&D Engineer Intern - FPGA Logic Synthesis",
-        "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-engineer-intern-fpga-logic-synthesis/44408/104097323216"
-      },
-      "key": "898112042e3bea1bc801b937",
-      "reasons": [
-        "Summer 2027",
-        "fpga",
-        "rtl",
-        "eda",
-        "electronic design automation",
-        "synopsys"
-      ],
-      "score": 98
-    },
-    {
-      "job": {
-        "company": "Synopsys",
-        "country_code": "US",
-        "description": "We Are Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow. Internship Experience At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide\u2014and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and start shaping your future today! Mission Statement Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what's possible, strive for excellence in the value we deliver, and build trust through how we work with one another. We're creating a culture where people can thrive, bold ideas can grow, and together we can shape what's next. What You'll Be Doing \u2022 Explore and prototype AI solutions : Work on exploring, prototyping, and evaluating AI algorithms and AI-driven solutions for engineering use cases within electronic design automation (EDA) \u2022 Prepare and analyze data : Prepare and analyze project data, checking quality and documenting assumptions while following applicable data protection and security requirements \u2022 Develop and test AI prototypes : Develop and test AI prototypes using appropriate programming tools and frameworks, with guidance from experienced engineers in the STG department \u2022 Evaluate and document AI approaches : Compare AI approaches against project requirements and baseline results, documenting strengths, limitations, and opportunities for improvement \u2022 Collaborate on integration : Collaborate with product and engineering partners to integrate promising AI capabilities into software, products, or workflows, contributing to real-world EDA solutions What You'll Need \u2022 Educational background : Currently pursuing a Master's degree in Computer Engineering, Electrical Engineering, Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a related technical field \u2022 Programming skills : Foundational programming skills, including the ability to write, test, and debug code for data analysis or AI projects \u2022 AI/ML knowledge : Basic understanding of AI or machine learning concepts, supported by relevant coursework or academic projects, with hands-on experience with AI technologies \u2022 EDA awareness : Basic understanding of Electronic Design Automation (EDA) principles and workflows \u2022 Analytical mindset : An analytical approach to working with data, evaluating results, and investigating unexpected outcomes \u2022 Communication skills : Clear communication and collaboration skills, with enthusiasm for working across disciplines and locations Key Program Facts \u2022 Program Length : 3-month summer internship program \u2022 Location : Sunnyvale, California \u2022 Working Model : In-office (5 days per week) \u2022 Full-Time/Part-Time : Full-time \u2022 Start Date : May 2027 Equal Opportunity Statement Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age, color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us. At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability. In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health, wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The base salary range for this role is across the U.S. Base Salary Range: Sunnyvale, California, United States - $0-$0",
-        "location": "Sunnyvale, California, United States",
-        "platform": "TalentBrew",
-        "posted": "2026-12-01",
-        "source_id": "19905",
-        "title": "Summer 2027: AI Engineering Intern",
-        "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineering-intern/44408/104049576736"
-      },
-      "key": "e4dd0c1f61914b9ab95cb790",
-      "reasons": [
-        "Summer 2027",
-        "eda",
-        "electronic design automation",
-        "synopsys",
-        "major metro"
-      ],
-      "score": 76
-    },
-    {
-      "job": {
-        "company": "Applied Materials",
-        "country_code": "",
-        "description": "",
-        "location": "Santa Clara,CA",
-        "platform": "Workday",
-        "posted": "",
-        "source_id": "/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Electrical-Engineer---BS-MS-Degree---Santa-Clara-_R2629428",
-        "title": "2027 Summer Intern - Electrical Engineer - BS/MS Degree, (Santa Clara)",
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Electrical-Engineer---BS-MS-Degree---Santa-Clara-_R2629428"
-      },
-      "key": "86c96ea2eadf4717b84c1639",
-      "reasons": [
-        "Summer 2027",
-        "electrical",
-        "major metro"
-      ],
-      "score": 74
-    },
-    {
-      "job": {
-        "company": "GlobalFoundries",
-        "country_code": "",
-        "description": "",
-        "location": "USA - California - Santa Clara",
-        "platform": "Workday",
-        "posted": "",
-        "source_id": "/job/USA---California---Santa-Clara/Foundation-IP-Design-Verification-Intern--Summer-2027-_JR-2604356",
-        "title": "Foundation IP Design Verification Intern (Summer 2027)",
-        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Foundation-IP-Design-Verification-Intern--Summer-2027-_JR-2604356"
-      },
-      "key": "9f887880ca046c20d27e9ab9",
-      "reasons": [
-        "Summer 2027",
-        "verification",
-        "major metro"
-      ],
-      "score": 72
-    },
-    {
-      "job": {
-        "company": "Applied Materials",
-        "country_code": "",
-        "description": "",
-        "location": "Santa Clara,CA",
-        "platform": "Workday",
-        "posted": "",
-        "source_id": "/job/Santa-ClaraCA/Summer-2027-Process-Engineer-Intern--Master-s--Santa-Clara--CA-_R2629701",
-        "title": "Summer 2027 Process Engineer Intern- Master's (Santa Clara, CA)",
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Process-Engineer-Intern--Master-s--Santa-Clara--CA-_R2629701"
-      },
-      "key": "e4674450c69800c8f2a43e66",
-      "reasons": [
-        "Summer 2027",
-        "process engineer",
-        "major metro"
-      ],
-      "score": 70
-    },
-    {
-      "job": {
-        "company": "Applied Materials",
-        "country_code": "US",
-        "description": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world\u2019s technology. What We Offer Location: Gloucester,MA You\u2019ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible\u2014while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We\u2019re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Applied Materials\u2019 Implant Demonstration Department is searching for an intern to join our team in Summer 2027! Our organization focuses on Customer demo execution, System and Process Characterization, Applications development and validation. The position will entail the following: Support process engineering through demo execution process. Collect data, analyze, and compile reports on basic process engineering experiments. Perform hardware characterization on basic systems Troubleshoot problems, perform Root Cause Analysis, and resolve basic process engineering issues. Measure film properties and organize data/reports for review. Generate internal documentation for products, presentations, and technical reports. Lead small development projects involving wafer metrology. 2027 Summer internship program start/end date: Monday, May 24 - Friday, August 13 Requirements Students must be pursuing a Bachelor/Master\u2019s degree program in Materials Science & Engineering, Chemical Engineering, Chemistry, Physics, or a related field Students must be in good academic standing at their university, with a preferred GPA of 3.0 or above on a 4.0 scale Experience in semiconductor processing or manufacturing preferred Quick learner Compensation $31 - $41 per hour Additional Information Time Type: Full time Employee Type: Intern / Student Travel: Yes, 10% of the Time Relocation Eligible: Yes The salary offered to a selected candidate will be based on multiple factors including location, hire grade, job-related knowledge, skills, experience, and with consideration of internal equity of our current team members. In addition to a comprehensive benefits package, candidates may be eligible for other forms of compensation such as participation in a bonus and a stock award program, as applicable. For all sales roles, the posted salary range is the Target Total Cash (TTC) range for the role, which is the sum of base salary and target bonus amount at 100% goal achievement. Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law. In addition, Applied endeavors to make our careers site accessible to all users. If you would like to contact us regarding accessibility of our website or need assistance completing the application process, please contact us via e-mail at Accommodations_Program@amat.com, or by calling our HR Direct Help Line at 877-612-7547, option 1, and following the prompts to speak to an HR Advisor. This contact is for accommodation requests only and cannot be used to inquire about the status of applications.",
-        "location": "Gloucester,MA",
-        "platform": "Workday",
-        "posted": "Posted 30+ Days Ago",
-        "source_id": "R2632317",
-        "title": "2027 Summer Process Engineer Intern - BS or MS (Gloucester, MA)",
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Process-Engineer-Intern---BS-or-MS--Gloucester--MA-_R2632317"
-      },
-      "key": "158faa74460a2576058f5d82",
-      "reasons": [
-        "Summer 2027",
-        "process engineer",
-        "wafer"
-      ],
-      "score": 69
-    },
-    {
-      "job": {
-        "company": "Applied Materials",
-        "country_code": "",
-        "description": "",
-        "location": "Gloucester,MA",
-        "platform": "Workday",
-        "posted": "",
-        "source_id": "/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineering-Intern---BS-or-MS--Gloucester--MA-_R2630812",
-        "title": "2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA)",
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineering-Intern---BS-or-MS--Gloucester--MA-_R2630812"
-      },
-      "key": "5b5cc1be7ba3ade4ede4b879",
-      "reasons": [
-        "Summer 2027",
-        "electrical"
-      ],
-      "score": 68
-    },
-    {
-      "job": {
-        "company": "Anduril",
-        "country_code": "",
-        "description": "<div class=\"content-intro\"><p>Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.</p></div><p>We are seeking an Optical Engineering Intern for Summer 2027! This is a paid, in-person internship based out of Boulder, CO or Waltham, MA. Projects will be scoped to be completed within the duration of a 12-week internship. As an intern you will have direct exposure to engineers involved in initial sizing, concept layouts, analysis, performance, trade studies, and concept refinement.</p>\n<ul>\n<li>Design lenses and optical components for high-performance imaging systems</li>\n<li>Develop and implement test setups, procedures, and data collection to transition products and systems from R&amp;D to production</li>\n<li>Evaluate and analyze prototype and production optical system performance data</li>\n<li>Collaborate with senior staff, systems engineers, and mechanical engineers to solve interdisciplinary technical problems</li>\n</ul>\n<p><strong>REQUIRED QUALIFICATIONS</strong>\u202f&nbsp;</p>\n<ul>\n<li>Must be pursuing a bachelor\u2019s or master\u2019s degree in Engineering, Physics, or Astronomy, with a concentration or coursework in Optics.&nbsp;</li>\n<li>Must be returning to school at the end of the internship to continue academic studies for at least one quarter or semester.</li>\n<li>Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required depending on program.</li>\n<li>Ability to complete an in-person 12-week internship in Waltham, MA, or Boulder, CO, in summer 2027.</li>\n</ul>\n<p><strong>PREFERRED QUALIFICATIONS</strong>\u202f&nbsp;</p>\n<ul>\n<li>Demonstrated first principles approach to optical problems</li>\n<li>Familiarity with opto-mechanical components (e.g. Thorlabs/Edmund hardware)</li>\n<li>Experience with Matlab, Python, or other scripting</li>\n</ul>\n<ul>\n<li>Excellent communication skills and ability to work well with others</li>\n</ul>\n<ul>\n<li>Experience with optical design and analysis software, preferably Zemax or CodeV</li>\n<li>Knowledge of image quality metrics such as MTF</li>\n<li>Optical component testing experience (spectral transmission, interferometry, etc.), optical system alignment and testing (EE, MTF, PSF, etc.), and opto-electrical system modeling</li>\n<li>Demonstrated experience in the integration, test, and performance requirements verification and validation of optical systems</li>\n</ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">US Hourly Range </div><div class=\"pay-range\"><span>$28</span><span class=\"divider\">&mdash;</span><span>$45 USD</span></div></div></div><div class=\"content-conclusion\"><p><span data-contrast=\"auto\">The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including:</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">&nbsp;</span></p>\n<p>&nbsp;</p>\n<h3 class=\"detailElios\"><strong>Benefits</strong></h3>\n<p><span data-contrast=\"auto\">At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you\u2019re supported in health, recovery, and whatever comes next.&nbsp;</span><em><span data-contrast=\"auto\">For more information, <a href=\"https://www.anduril.com/careers\">Explore Our Benefits</a>.</span></em></p>\n<p>&nbsp;</p>\n<div class=\"RichText column1\">\n<h3 class=\"detailElios\"><strong>Protecting Yourself from Recruitment Scams</strong></h3>\n<p class=\"detailElios\">Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information.</p>\n</div>\n<div class=\"RichText column2\">\n<p class=\"detailElios\">To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind:</p>\n<ul>\n<li>\n<p class=\"detailElios\"><strong>No Financial Requests:&nbsp;</strong>Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates.</p>\n</li>\n<li><strong>Please always verify communications:</strong>\n<ul>\n<li>Direct from Anduril: If you receive an email from one of our recruiters, it will <em>only</em> come from an <code>@anduril.com</code> address.\n<ul>\n<li>Some candidates may be contacted by our virtual recruiter <a href=\"mailto:andi@recruiting.anduril.com\">andi@recruiting.anduril.com</a>.&nbsp;</li>\n</ul>\n</li>\n<li>Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to <a href=\"mailto:contact@anduril.com\">contact@anduril.com</a>.&nbsp;</li>\n</ul>\n</li>\n<li>\n<p class=\"detailElios\"><strong>Exercise Caution with Unsolicited Outreach:</strong>&nbsp;If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links.</p>\n</li>\n<li>\n<p class=\"detailElios\"><strong>What to Do If You Suspect Fraud:</strong>&nbsp;Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to&nbsp;<a href=\"mailto:contact@anduril.com\">contact@anduril.com</a>. Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts.</p>\n</li>\n</ul>\n</div>\n<h3>&nbsp;</h3>\n<h3><strong>Data Privacy</strong></h3>\n<p><span data-contrast=\"auto\">To view Anduril's candidate data privacy policy, please visit </span><span data-contrast=\"none\"><span data-ccp-charstyle=\"Hyperlink\"><a href=\"https://anduril.com/applicant-privacy-notice/\">https://anduril.com/applicant-privacy-notice/</a></span></span><span data-contrast=\"auto\">.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">&nbsp;</span></p>\n<p>&nbsp;</p>\n<p><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security.</span></p></div>",
-        "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
-        "platform": "Greenhouse",
-        "posted": "2026-12-01T14:49:35-05:00",
-        "source_id": "5313298007",
-        "title": "2027 Optical Engineer Intern",
-        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007"
-      },
-      "key": "f1cae6548f292efd339fe25b",
-      "reasons": [
-        "Summer 2027",
-        "optical engineer"
-      ],
-      "score": 63
-    }
-  ],
+  "pending": [],
   "seen": [
     "0124a10d720250b57906f0a8",
     "023f3878ee56acb08b65b2ab",
@@ -207,6 +20,7 @@
     "0d25efb84c70fb3a5530cc76",
     "0eb8d0bea99e042f50ad9df3",
     "1011a81f0bc8922388bf23dc",
+    "107bf8de4b748a4ab4a44c84",
     "108f3a8a4108385a396c",
     "13823d761039b33a3f425dca",
     "14190494150cc11551a4d7cd",
@@ -409,6 +223,7 @@
     "c736cc2fb73c8d8421e130ca",
     "c73e5130a525d5b2ff039a77",
     "c98baff5932f30f19f270954",
+    "cb53747aca7092c649a4d86d",
     "cc370e38637838dc53799500",
     "cc9bc4766e239fdfcdb2d627",
     "cd20775ac9f41692a03cc873",
