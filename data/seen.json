@@ -1,5 +1,113 @@
 {
-  "pending": [],
+  "pending": [
+    {
+      "job": {
+        "company": "Marvell",
+        "country_code": "US",
+        "description": "About Marvell Marvell\u2019s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Marvell's Data Center Optical Engineering team works on advanced, highly integrated technologies, including silicon photonics, high-speed transmit and receive amplifiers, controller ASICs, Marvell DSPs, and embedded firmware. We are responsible for the design, verification, validation, and system-level testing of cutting-edge optical products, ensuring reliable performance across a wide range of operating conditions. In this role, you will work alongside experienced engineers and gain hands-on exposure to hardware and firmware bring-up, testing, debugging, automation, and system integration activities. You will also experience the full product development lifecycle, from early architecture and prototyping through qualification and New Product Introduction (NPI). This is an exciting opportunity to learn state-of-the-art optical communication technologies while making meaningful contributions to products deployed in leading data center networks worldwide. What You Can Expect Work on-site in Santa Clara, supporting the design, validation, and characterization of high-speed hardware platforms for data center and networking applications Assist with evaluation board design, including schematic capture, PCB layout reviews, Allegro design activities, and simulation work to ensure signal integrity (SI) and power integrity (PI) requirements are met Gain hands-on experience using industry-standard laboratory equipment and tools to debug, validate, and troubleshooting hardware designs Develop and execute test plans, collect and analyze data, and help automate validation workflows to improve engineering efficiency Collaborate closely with architecture, firmware, validation, and operations teams to understand system requirements, integration challenges, and product development processes Learn and apply leading-edge technologies across both optical and high-speed electrical domains while contributing to real-world engineering projects What We're Looking For Currently pursuing a Bachelor's Degree in Electrical Engineering, Computer Engineering, or a related field with an expected graduation date between Fall 2027 \u2013 Summer 2028 Strong understanding of electronics fundamentals, including analog and digital circuit design, power delivery, signal integrity, and high-speed interfaces Familiarity with schematic capture, PCB design concepts, and electronic design automation (EDA) tools such as Cadence Allegro, OrCAD, or similar Exposure to laboratory equipment such as oscilloscopes, spectrum analyzers, network analyzers, power supplies, and logic analyzers Basic knowledge of high-speed serial interfaces (PCIe, Ethernet, SerDes, I2C, SPI, UART) is a plus Strong problem-solving, analytical, and debugging skills with attention to detail Excellent communication skills and ability to collaborate effectively in a cross-functional engineering team Self-motivated, eager to learn, and enthusiastic about working on cutting-edge optical and networking technologies Expected Base Pay Range (USD) 28 - 56, $ per hour. The successful candidate\u2019s starting base pay will be determined based on job-related skills, experience, qualifications, work location and market conditions. The expected base pay range for this role may be modified based on market conditions. &#xa;&#xa; Additional Compensation and Benefit Elements Marvell is committed to providing exceptional, comprehensive benefits that support our employees at every stage - from internship to retirement and through life\u2019s most important moments. Our offerings are built around four key pillars: financial well-being, family support, mental and physical health, and recognition. Highlights for our interns: medical, dental, and vision coverage, perks and discounts, robust mental health resources to prioritize emotional well-being, and paid holidays. Additional compensation may be available for intern PhD candidates. We look forward to sharing more with you during the interview process. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status. Any applicant who requires a reasonable accommodation during the selection process should contact Marvell HR Helpdesk at TAOps@marvell.com . Interview Integrity To support fair and authentic hiring practices, candidates are not permitted to use AI tools (such as transcription apps, real-time answer generators like ChatGPT or Copilot, or automated note-taking bots) during interviews. These tools must not be used to record, assist with, or enhance responses in any way. Our interviews are designed to evaluate your individual experience, thought process, and communication skills in real time. Use of AI tools without prior instruction from the interviewer will result in disqualification from the hiring process. This position may require access to technology and/or software subject to U.S. export control laws and regulations, including the Export Administration Regulations (EAR). As such, applicants must be eligible to access export-controlled information as defined under applicable law. Marvell may be required to obtain export licensing approval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3), all applicants may be subject to an export license review process prior to employment. #LI-TT1",
+        "location": "Santa Clara, CA",
+        "platform": "Workday",
+        "posted": "Posted 6 Days Ago",
+        "source_id": "2603865",
+        "title": "Hardware & Design Verification Intern, BS - Summer 2027",
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1"
+      },
+      "key": "441f06d46f591c05f4247450",
+      "reasons": [
+        "Summer 2027",
+        "hardware",
+        "verification",
+        "digital circuit",
+        "circuit design",
+        "pcb"
+      ],
+      "score": 109
+    },
+    {
+      "job": {
+        "company": "Marvell",
+        "country_code": "US",
+        "description": "About Marvell Marvell\u2019s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact DCG (Data Center Group) builds advanced technology for cloud and data center customers who are constructing the infrastructure behind the AI era. Our team designs Ethernet switch SoCs that power high-performance AI computing in the data center. What You Can Expect Design and implement RTL modules in Verilog or SystemVerilog for assigned digital logic blocks Create testbenches and run simulations to confirm the functional correctness of your designs Debug simulation failures and work with verification engineers to resolve design issues Run lint and confirm RTL is clean and meets timing and area targets Document block specifications, interface definitions, and design decisions for the team What We're Looking For Currently pursuing a Bachelor\u2019s degree in Electrical Engineering, Computer Engineering, or a closely related field with an expected graduation date of December 2027-May 2028. Solid understanding of digital logic design fundamentals, including combinational and sequential logic, finite state machines, and timing concepts Hands-on RTL coding experience in Verilog or SystemVerilog, demonstrated through coursework or personal projects that synthesize cleanly and function correctly Familiarity with clock domain crossing (CDC) and reset domain crossing (RDC) concepts Preferred: experience with Ethernet interface protocols Strong communication skills and the ability to collaborate with design, verification, and physical design teams Expected Base Pay Range (USD) 30 - 59, $ per hour. The successful candidate\u2019s starting base pay will be determined based on job-related skills, experience, qualifications, work location and market conditions. The expected base pay range for this role may be modified based on market conditions. &#xa;&#xa; Additional Compensation and Benefit Elements Marvell is committed to providing exceptional, comprehensive benefits that support our employees at every stage - from internship to retirement and through life\u2019s most important moments. Our offerings are built around four key pillars: financial well-being, family support, mental and physical health, and recognition. Highlights for our interns: medical, dental, and vision coverage, perks and discounts, robust mental health resources to prioritize emotional well-being, and paid holidays. Additional compensation may be available for intern PhD candidates. We look forward to sharing more with you during the interview process. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status. Any applicant who requires a reasonable accommodation during the selection process should contact Marvell HR Helpdesk at TAOps@marvell.com . Interview Integrity To support fair and authentic hiring practices, candidates are not permitted to use AI tools (such as transcription apps, real-time answer generators like ChatGPT or Copilot, or automated note-taking bots) during interviews. These tools must not be used to record, assist with, or enhance responses in any way. Our interviews are designed to evaluate your individual experience, thought process, and communication skills in real time. Use of AI tools without prior instruction from the interviewer will result in disqualification from the hiring process. This position may require access to technology and/or software subject to U.S. export control laws and regulations, including the Export Administration Regulations (EAR). As such, applicants must be eligible to access export-controlled information as defined under applicable law. Marvell may be required to obtain export licensing approval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3), all applicants may be subject to an export license review process prior to employment. #LI-TT1",
+        "location": "Santa Clara, CA",
+        "platform": "Workday",
+        "posted": "Posted 2 Days Ago",
+        "source_id": "2604006",
+        "title": "RTL Design Intern, BS - Summer 2027",
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006"
+      },
+      "key": "7c88b6e8b2d7d7af1bff5ee3",
+      "reasons": [
+        "Summer 2027",
+        "rtl",
+        "systemverilog",
+        "verilog",
+        "physical design",
+        "major metro"
+      ],
+      "score": 98
+    },
+    {
+      "job": {
+        "company": "Marvell",
+        "country_code": "US",
+        "description": "About Marvell Marvell\u2019s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact DCG (Data Center Group) builds advanced technology for cloud and data center customers who are constructing the infrastructure behind the AI era. Our team designs Ethernet switch SoCs that power high-performance AI computing in the data center. What You Can Expect Run logic synthesis on assigned RTL blocks and review the resulting netlists for correctness Write and update synthesis constraints, including clocks, I/O delays, and timing exceptions, to match block specifications. Analyze synthesis reports to identify timing, area, and power issues, and recommend RTL or constraint changes to address them. Read and interpret RTL to understand block and guide synthesis setup decisions. Document synthesis results, constraint decisions, and quality-of-results trends for the design team. What We're Looking For Currently pursuing a Bachelor of Science degree in Electrical Engineering, Computer Engineering, or a closely related field with an expected graduation date of December 2027-May 2028. Familiarity with logic synthesis flows and the timing, area, and power reports they generate Working knowledge of synthesis constraint development, including SDC for clock definitions, I/O delays, and timing exceptions Understanding of static timing analysis (STA) concepts, such as setup and hold checks, clock skew, and critical path analysis Hands-on experience with synthesis or STA tools such as Synopsys Design Compiler, PrimeTime, or Cadence Genus and Tempus is a plus Expected Base Pay Range (USD) 30 - 59, $ per hour. The successful candidate\u2019s starting base pay will be determined based on job-related skills, experience, qualifications, work location and market conditions. The expected base pay range for this role may be modified based on market conditions. &#xa;&#xa; Additional Compensation and Benefit Elements Marvell is committed to providing exceptional, comprehensive benefits that support our employees at every stage - from internship to retirement and through life\u2019s most important moments. Our offerings are built around four key pillars: financial well-being, family support, mental and physical health, and recognition. Highlights for our interns: medical, dental, and vision coverage, perks and discounts, robust mental health resources to prioritize emotional well-being, and paid holidays. Additional compensation may be available for intern PhD candidates. We look forward to sharing more with you during the interview process. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status. Any applicant who requires a reasonable accommodation during the selection process should contact Marvell HR Helpdesk at TAOps@marvell.com . Interview Integrity To support fair and authentic hiring practices, candidates are not permitted to use AI tools (such as transcription apps, real-time answer generators like ChatGPT or Copilot, or automated note-taking bots) during interviews. These tools must not be used to record, assist with, or enhance responses in any way. Our interviews are designed to evaluate your individual experience, thought process, and communication skills in real time. Use of AI tools without prior instruction from the interviewer will result in disqualification from the hiring process. This position may require access to technology and/or software subject to U.S. export control laws and regulations, including the Export Administration Regulations (EAR). As such, applicants must be eligible to access export-controlled information as defined under applicable law. Marvell may be required to obtain export licensing approval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3), all applicants may be subject to an export license review process prior to employment. #LI-TT1",
+        "location": "Santa Clara, CA",
+        "platform": "Workday",
+        "posted": "Posted 2 Days Ago",
+        "source_id": "2604005",
+        "title": "Synthesis and STA Intern, BS - Summer 2027",
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1"
+      },
+      "key": "40db565681c4faaf6544f837",
+      "reasons": [
+        "Summer 2027",
+        "rtl",
+        "static timing",
+        "synopsys",
+        "cadence",
+        "major metro"
+      ],
+      "score": 81
+    },
+    {
+      "job": {
+        "company": "GlobalFoundries",
+        "country_code": "",
+        "description": "",
+        "location": "USA - Vermont - Essex Junction",
+        "platform": "Workday",
+        "posted": "",
+        "source_id": "/job/USA---Vermont---Essex-Junction/Technology-Development-Intern--RF-GaN--Summer-2027-_JR-2604282",
+        "title": "Technology Development Intern, RF GaN (Summer 2027)",
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Technology-Development-Intern--RF-GaN--Summer-2027-_JR-2604282"
+      },
+      "key": "ce29e2f101a8935a7acd7cdd",
+      "reasons": [
+        "Summer 2027",
+        "rf"
+      ],
+      "score": 66
+    },
+    {
+      "job": {
+        "company": "Analog Devices",
+        "country_code": "US",
+        "description": "Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you intellectually and professionally? About Analog Devices Analog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X . At ADI, you will learn from the brightest minds who are here to help you grow and succeed. During your internship, you will make an impact through work on meaningful projects alongside a team of experts. Collaborating with colleagues in an environment of respect and responsibility, you will create connections that will become a part of your professional network. ADI\u2019s culture values aligned goals, work-life balance, continuous and life-long learning opportunities, and shared rewards. The internship program features various lunch-and-learn topics and social events with other interns and full-time employees. At ADI, our goal is to develop our interns so they are the first to be considered for full-time roles. Apply now for the opportunity to grow your career and help innovate ahead of what\u2019s possible. Mechanical Engineering Co-op (6 Months) Analog Garage | Advanced Robotics Duration: 6-Month Co-op Anticipated Start Date: January or February 2027 Analog Garage At the Analog Garage, we invent what\u2019s next. We are an innovation engine where small, highly interdisciplinary teams tackle hard problems, rapidly prototype novel technologies, and translate breakthrough ideas into real-world impact. If problem-solving through teamwork is in your DNA, and you\u2019re excited by inventing new electromechanical systems that enable the future of robotics, this could be the perfect role for you. Our Advanced Robotics team is focused on creating foundational technologies that help our customers build smarter, more capable robotic systems that transform how work gets done. Role Overview We are seeking a Mechanical Engineering Co-op for a 6-month assignment, with an anticipated start date in January or February 2027. As a Mechanical Engineering Co-op in the Analog Garage, you will assist in developing innovative hardware designs that enable our customers to build and deliver robotics solutions. The ideal candidate has experience working on robots and robotic subsystems. You will work closely with experts in electronics, sensing, actuation, controls, and software to take concepts from early exploration through functional prototypes and, in some cases, into productization paths for ADI customers. This position reports to the Principal Engineer of the Mechanical Team within the Advanced Robotics Group. Key Responsibilities Collaborate with a highly interdisciplinary team to develop robotic systems and subsystems. Produce CAD designs and drawings of robotic systems and subsystems. Communicate design intent, results, and tradeoffs clearly through sketches, CAD, documentation, and reviews. Assemble robotic systems and subsystems from components. Implement control algorithms to control robot motion. Run robotic experiments and collect robot training data. Basic Qualifications Currently enrolled in a Master's or PhD program in Mechanical Engineering, Mechatronics, Robotics, or a related field. Strong fundamentals in mechanical design, material properties, material selection, and manufacturing processes. Proficiency with CAD tools such as SolidWorks (strong preference), Onshape, or equivalent, including best practices for part design, assemblies, and tolerance specification. Basic understanding of control algorithms and some experience deploying them on hardware. Proven ability to communicate complex technical concepts clearly using simple language and visuals. Strong analytical skills, attention to detail, and effective communication skills. Preferred Qualifications Experience developing and testing mechanical robotics equipment. Proficiency with SolidWorks. Experience designing and deploying robotic control algorithms. Experience in actuation and motor development or deployment. Why the Analog Garage? The Analog Garage is where ADI explores advanced technologies with the freedom to experiment and the support to scale. You'll work alongside curious, motivated engineers who care deeply about learning, impact, and building things that matter. This 6-month co-op opportunity offers hands-on experience working alongside experienced engineers on innovative robotics technologies, providing valuable exposure to real-world engineering challenges and the development of next-generation robotic systems. For positions requiring access to technical data, Analog Devices, Inc. may have to obtain export \u00a0licensing approval from the U.S. Department of Commerce - Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. \u00a0As such, applicants for this position \u2013 except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) \u2013 may have to go through an export licensing review process. Analog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion, age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other legally protected group. EEO is the Law: Notice of Applicant Rights Under the Law . Job Req Type: Internship/Cooperative Required Travel: No The expected wage range for a new hire into this position is $22 to $41. Actual wage offered may vary depending on work location , experience, education, training, external market data, internal pay equity, or other bona fide factors.",
+        "location": "US, MA, Wilmington",
+        "platform": "Workday",
+        "posted": "Posted Yesterday",
+        "source_id": "R268505",
+        "title": "Mechanical Engineer - Advanced Robotics Intern",
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mechanical-Engineer---Advanced-Robotics-Intern_R268505"
+      },
+      "key": "cf73eae08e10116753672531",
+      "reasons": [
+        "2027 internship",
+        "robotics"
+      ],
+      "score": 62
+    }
+  ],
   "seen": [
     "0124a10d720250b57906f0a8",
     "023f3878ee56acb08b65b2ab",
@@ -77,8 +185,10 @@
     "3b0eb4f9cb58ca7f6452318a",
     "3eb600a775ac7ec4751c232e",
     "3ffdee8c029162e59878e3d5",
+    "40db565681c4faaf6544f837",
     "436910276a39073ef33116fb",
     "43905320196c873134f23c79",
+    "441f06d46f591c05f4247450",
     "466850bbd729024daf0e1edf",
     "4708ab97a170a842dd7e8cb6",
     "480c2e664dbd2aff79d86a89",
@@ -133,6 +243,7 @@
     "78e62ca5f34bba383a233a4e",
     "79bd977abd1c66cd5ee930b8",
     "7a9883bbde47bde1c2c2ca19",
+    "7c88b6e8b2d7d7af1bff5ee3",
     "7d6e665ed3828109dd9f9712",
     "7e5772c59ddff8af7244b482",
     "7e89d1b302d376189d1e8590",
@@ -239,6 +350,8 @@
     "cc370e38637838dc53799500",
     "cc9bc4766e239fdfcdb2d627",
     "cd20775ac9f41692a03cc873",
+    "ce29e2f101a8935a7acd7cdd",
+    "cf73eae08e10116753672531",
     "d02f220bec26e6970d2e29d2",
     "d11e60009f2d6facda068e9f",
     "d2bed8260a3d8f6900f62ca8",
