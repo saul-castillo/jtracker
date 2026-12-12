@@ -1,69 +1,5 @@
 {
-  "pending": [
-    {
-      "job": {
-        "company": "Synopsys",
-        "country_code": "US",
-        "description": "We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow. Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide\u2014and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and start shaping your future today! Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what\u2019s possible, strive for excellence in the value we deliver, and build trust through how we work with one another. We\u2019re creating a culture where people can thrive, bold ideas can grow, and together we can shape what\u2019s next. What You\u2019ll Be Doing: Work on next-generation Hardware-Assisted Verification (HAV) solutions spanning emulation, FPGA prototyping, protocol verification, VIP, and complex SoC verification. Develop and apply Agentic AI and automation to accelerate verification workflows, including testbench integration, failure triage, debug, root-cause analysis, and verification productivity. Collaborate with Verification, Emulation, Protocol VIP, R&D, and Applications Engineering teams to build scalable, reusable AI-enabled verification solutions. Prototype, evaluate, and iterate on AI-assisted debugging/triage approaches using real verification data and practical engineering constraints. Document findings and share insights with the broader team, contributing ideas that improve usability, reliability, and adoption of new workflows. What You\u2019ll Need: Currently pursuing a BS/MS in Electrical Engineering, Computer Engineering, Computer Science, or a related field. Strong fundamentals in digital design and verification. Familiarity with SystemVerilog /Verilog and programming in Python and/or C++ . Strong debugging, problem-solving, and communication skills, with an interest in collaborating across teams. Exposure to (or strong interest in) one or more of the following: emulation/HAV, FPGA prototyping, UVM/VIP, SoC verification, or protocol verification. Experience with\u2014or strong curiosity about \u2014applying Agentic AI/LLMs and automation to complex verification and debug workflows. Key Program Facts: Program Length: 12 weeks Location: Sunnyvale, CA Working Model: In-office Full-Time/Part-Time: Full-time Start Date: May 2027 Equal Opportunity Statement: Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age, color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us. At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability. In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health, wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The base salary range for this role is across the U.S. Base Salary Range: Sunnyvale, California, United States - $0-$0",
-        "location": "Sunnyvale, California, United States",
-        "platform": "TalentBrew",
-        "posted": "2026-12-10",
-        "source_id": "20029",
-        "title": "Summer 2027: Hardware-Assisted Verification & Agentic AI Intern",
-        "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-hardware-assisted-verification-and-agentic-ai-intern/44408/104441828240"
-      },
-      "key": "efd2ee7903afa195bd4280ff",
-      "reasons": [
-        "Summer 2027",
-        "hardware",
-        "verification",
-        "systemverilog",
-        "verilog",
-        "fpga"
-      ],
-      "score": 109
-    },
-    {
-      "job": {
-        "company": "Synopsys",
-        "country_code": "US",
-        "description": "We Are: Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow. Internship Experience: At Synopsys, interns dive into real-world projects, gaining hands-on experience while collaborating with our passionate teams worldwide\u2014and having fun in the process! You'll have the freedom to share your ideas, unleash your creativity, and explore your interests. This is your opportunity to bring your solutions to life and work with cutting-edge technology that shapes not only the future of innovation but also your own career path. Join us and start shaping your future today! Mission Statement: Our mission is to empower innovators to drive human advancement. Together, we embrace agility, have the courage to challenge what\u2019s possible, strive for excellence in the value we deliver, and build trust through how we work with one another. We\u2019re creating a culture where people can thrive, bold ideas can grow, and together we can shape what\u2019s next. What You\u2019ll Be Doing: Develop and optimize GPU-accelerated components for compute-intensive R&D workloads in EDA, with a focus on static timing analysis-related pipelines. Implement, profile, and tune kernels and parallel algorithms; analyze performance bottlenecks and propose improvements. Create benchmarking and validation tests to ensure correctness, numerical stability, and measurable speedups versus CPU baselines. Collaborate with engineers to integrate GPU-enabled capabilities into existing software systems, build flows, and CI pipelines. Write clear documentation and maintainable code to support long-term adoption by the broader team. What You\u2019ll Need: Currently pursuing a Master\u2019s or Ph.D. in Computer Science, Computer Engineering, Electrical Engineering, Software Engineering, Physics/Applied Physics, Mathematics/Applied Mathematics, or a related field (students near completion preferred). Masters or Ph.D. candidates should have a strong background in EDA\u2014particularly static timing analysis\u2014and/or GPU programming. Strong software engineering fundamentals: data structures/algorithms, debugging, and performance profiling (typically C++ plus GPU toolchains such as CUDA or similar). Ability to communicate technical tradeoffs and collaborate effectively across R&D and product teams. Key Program Facts: Program Length: 3 months (Summer 2027) Location: Sunnyvale, United States Working Model: In Office (5 days per week) Full-Time/Part-Time: Full-Time Start Date: May 2027 Compensation: Salary range is USD $34\u2013$48 per hour Equal Opportunity Statement: Synopsys is committed to creating an inclusive workplace and is an equal opportunity employer. We welcome all qualified applicants to apply, regardless of age, color, family or medical leave, gender identity or expression, marital status, disability, race and ethnicity, religion, sexual orientation, or any other characteristic protected by local laws. If you need assistance or a reasonable accommodation during the application process, please reach out to us. At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability. In addition to the base salary, this role may be eligible for an annual bonus, equity, and other discretionary bonuses. Synopsys offers comprehensive health, wellness, and financial benefits as part of a competitive total rewards package. The actual compensation offered will be based on a number of job-related factors, including location, skills, experience, and education. Your recruiter can share more specific details on the total rewards package upon request. The base salary range for this role is across the U.S. Base Salary Range: Sunnyvale, California, United States - $0-$0",
-        "location": "Sunnyvale, California, United States",
-        "platform": "TalentBrew",
-        "posted": "2026-12-10",
-        "source_id": "20003",
-        "title": "Summer 2027: R&D Software Engineering (GPU) Internship",
-        "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-software-engineering-gpu-internship/44408/104451329488"
-      },
-      "key": "64c0d1b67a165cbdfa11dc6f",
-      "reasons": [
-        "Summer 2027",
-        "static timing",
-        "eda",
-        "synopsys",
-        "major metro"
-      ],
-      "score": 76
-    },
-    {
-      "job": {
-        "company": "Siemens EDA",
-        "country_code": "",
-        "description": "Job ID 531925 Posted since 10-Dec-2026 Organization Digital Industries Field of work Internal Services Company Siemens Industry Software Inc. Experience level Student (Not Yet Graduated) Job type Full-Time temporary Work mode Hybrid (Remote/Office) Employment type Fixed Term Location(s) Burlington - Massachusetts - United States of America",
-        "location": "Burlington , Massachusetts , United States of America",
-        "platform": "Avature",
-        "posted": "",
-        "source_id": "Job ID: 531925",
-        "title": "Strategic Student Program: Software Development Intern (Summer 2027; EDA HAV)",
-        "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531925"
-      },
-      "key": "49fc1b1b2faf297cd8f57f4d",
-      "reasons": [
-        "Summer 2027"
-      ],
-      "score": 55
-    }
-  ],
+  "pending": [],
   "seen": [
     "0124a10d720250b57906f0a8",
     "023f3878ee56acb08b65b2ab",
@@ -139,6 +75,7 @@
     "39d9033e523fe53d04689a71",
     "3b09c4eb678f5118654f6ce0",
     "3b0eb4f9cb58ca7f6452318a",
+    "3b7d59c4607dc68f8c2acc5c",
     "3eb600a775ac7ec4751c232e",
     "3ffdee8c029162e59878e3d5",
     "40db565681c4faaf6544f837",
@@ -336,10 +273,13 @@
     "e2efa0cceb00d4a657f8cb40",
     "e4674450c69800c8f2a43e66",
     "e4dd0c1f61914b9ab95cb790",
+    "e6dce8f3929d09ccb120d778",
     "e7beaeaa3ca94d836abfef0c",
+    "e949db581bc1e42bb0970bad",
     "ea2775a9769458c5ed9fbc56",
     "ea4fd97b8aa89c38c45e83af",
     "ea8abab0c00ed7c35c245be5",
+    "ebfae9ebbc00e51e29e1508a",
     "ec363e1ad2d87cdf57893b99",
     "ed7d26892c00abae7f7d225a",
     "eea2b7488535731a0993d3df",
