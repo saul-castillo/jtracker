@@ -1,115 +1,12 @@
 {
-  "pending": [
-    {
-      "job": {
-        "company": "Renesas",
-        "country_code": "US",
-        "description": "Summer 2027 Internship - May 24, 2027 - August 13, 2027 This role can be filled in Morrisville, NC. Our Infrastructure Power team is looking for a talented Electrical Engineering student with a strong interest in analog systems, power electronics, and switching voltage regulators to join our System Design team in Austin, Texas. Our team develops industry-leading digital multiphase power management solutions for high-performance computing, AI, and data center applications. This internship provides an opportunity to work on the architecture, modeling, analysis, and characterization of advanced power conversion systems, combining analog power electronics principles with digital control technologies. The selected candidate will work closely with experienced system architects, analog designers, and digital engineers to investigate power converter behavior, evaluate control architectures, and support the development of next-generation digital power controllers. Job Responsibilities Support system-level design, modeling, and characterization of high-performance switching voltage regulators and multiphase DC/DC converters. Analyze power conversion architectures and their behavior under steady-state and dynamic operating conditions. Develop and evaluate models of power stages, including inductors, capacitors, switching devices, and associated parasitics. Support control loop analysis and compensation design, including frequency response, stability, bandwidth, phase margin, and transient performance. Perform system-level simulations to study voltage regulation, load transients, current sharing, ripple, and power conversion efficiency. Investigate interactions between analog power stages, sensing circuits, and digital control algorithms. Develop and improve behavioral models using MATLAB, Python, Verilog, SystemVerilog, or other simulation environments. Assist in translating analog system requirements into digital control and implementation specifications. Support modeling and characterization of current and voltage sensing, filtering, and signal processing functions. Collaborate with digital design and verification engineers to investigate system behavior and validate control algorithms. Document simulation methodologies, design trade-offs, technical findings, and recommendations. Currently pursuing a Bachelor's, Master's, or PhD degree in Electrical Engineering or a related field. Strong academic foundation in analog electronics and circuit analysis. Coursework or project experience in power electronics, switching regulators, or DC/DC converters. Understanding of feedback control theory, transfer functions, frequency response, and stability analysis. Familiarity with circuit simulation or numerical analysis tools such as MATLAB, Simulink, SIMPLIS, PSpice, or LTspice. Basic programming or scripting experience. Strong analytical and problem-solving skills. Ability to communicate technical concepts and work effectively with a multidisciplinary engineering team. Preferred Qualifications Academic, research, or project experience with buck converters, synchronous regulators, or multiphase power conversion systems. Understanding of converter control techniques such as voltage-mode control, current-mode control, or digitally controlled power converters. Experience analyzing loop compensation, Bode plots, phase margin, transient response, and small-signal models. Familiarity with magnetics, inductors, coupled inductors, and switching converter parasitics. Exposure to digital signal processing concepts, ADCs, digital filters, or digitally implemented feedback controllers. Basic knowledge of Verilog or SystemVerilog, including the ability to read RTL or develop simple behavioral models. Familiarity with mixed-signal simulation or system-level modeling environments. Experience with power electronics laboratory equipment such as oscilloscopes, electronic loads, power supplies, and frequency response analyzers. Familiarity with Linux/Unix development environments and Python-based analysis. Learning Opportunities The intern will gain practical experience in the design and analysis of advanced digital power management systems, working at the intersection of analog power electronics, control theory, and digital implementation. The role will provide exposure to next-generation multiphase voltage regulator architectures, control loop development, behavioral modeling, and cross-functional system design activities supporting real semiconductor products. Renesas is an embedded semiconductor solution provider driven by its Purpose, To Make Our Lives Easier . With a global team of over 21,000 engineers and problem solvers in more than 30 countries, we offer the opportunity to work on world\u2011leading technology for Automotive, Industrial, Infrastructure, and IoT, shaping a safer, healthier, greener, and smarter future. At Renesas, TAGIE is our culture, grounded in being Transparent, Agile, Global, Innovative, and Entrepreneurial. It shapes how we work, grow and deliver on our purpose together. This collaborative spirit and mindset drive our semiconductor technology to transform industries and impact millions of lives. We believe in rewarding our employees with a competitive benefits package alongside their salary. More information will be provided during the hiring process. Are you ready to join our team and shape the future with us? Renesas Electronics is an equal opportunity and affirmative action employer, committed to supporting diversity and fostering a work environment free of discrimination on the basis of sex, race, religion, national origin, gender, gender identity, gender expression, age, sexual orientation, military status, veteran status, or any other basis protected by law. For more information, please read our Diversity & Inclusion Statement . Renesas Electronics deals with dual-use technology that is subject to U.S. export controls regulations. Under these regulations it may be necessary for Renesas to obtain U.S. government export license prior to release of technology to certain persons. The decision whether or not to file or pursue an export license application is at the sole discretion of Renesas.",
-        "location": "Morrisville, North Carolina, United States",
-        "platform": "SmartRecruiters",
-        "posted": "2026-12-15T15:19:21.997Z",
-        "source_id": "744000167244609",
-        "title": "Mixed-Signal System Design Intern",
-        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167244609-mixed-signal-system-design-intern"
-      },
-      "key": "07593242bc7532dfc66379e2",
-      "reasons": [
-        "Summer 2027",
-        "mixed-signal",
-        "systemverilog",
-        "verilog",
-        "rtl",
-        "power electronics"
-      ],
-      "score": 93
-    },
-    {
-      "job": {
-        "company": "Marvell",
-        "country_code": "",
-        "description": "",
-        "location": "Santa Clara, CA",
-        "platform": "Workday",
-        "posted": "",
-        "source_id": "/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006",
-        "title": "RTL Design Intern, BS - Summer 2027",
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006"
-      },
-      "key": "1b35cb4dd0e2b8474673abc6",
-      "reasons": [
-        "Summer 2027",
-        "rtl",
-        "major metro"
-      ],
-      "score": 74
-    },
-    {
-      "job": {
-        "company": "Siemens EDA",
-        "country_code": "",
-        "description": "Job ID 531573 Posted since 11-Dec-2026 Organization Digital Industries Field of work Internal Services Company Siemens Industry Software Inc. Experience level Student (Not Yet Graduated) Job type Full-Time temporary Work mode Hybrid (Remote/Office) Employment type Fixed Term Location(s) Santa Clara - California - United States of America",
-        "location": "Santa Clara , California , United States of America",
-        "platform": "Avature",
-        "posted": "",
-        "source_id": "Job ID: 531573",
-        "title": "Strategic Student Program: Physical Design & Product Engineering Intern (Summer 2027, EDA)",
-        "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531573"
-      },
-      "key": "66fac59b902725860313f171",
-      "reasons": [
-        "Summer 2027",
-        "physical design",
-        "major metro"
-      ],
-      "score": 73
-    },
-    {
-      "job": {
-        "company": "Draper",
-        "country_code": "US",
-        "description": "Overview: Draper is an independent, nonprofit research and development company headquartered in Cambridge, MA. The 2,000+ employees of Draper tackle important national challenges with a promise of delivering successful and usable solutions. From military defense and space exploration to biomedical engineering, lives often depend on the solutions we provide. Our multidisciplinary teams of engineers and scientists work in a collaborative environment that inspires the cross-fertilization of ideas necessary for true innovation. For more information about Draper, visit www.draper.com . Job Description Summary: The candidate will work with Draper\u2019s Software Engineering Division with the focus on low level software for real-time embedded systems. This is an excellent opportunity for college students who would like to apply their skills to practical applications. Job Description: Duties/Responsibilities Design, develop, and enhancement engineering solutions for challenging problems. Implement, test, perform analysis, and provide documentation support. Generate and present test reports including plots, tables, evaluation criteria, and conclusions from data collected and analyzed throughout the test process. Complete assignments designed to develop a practical knowledge of processes, procedures, equipment, facilities, and systems as well as their interrelationships within engineering disciplines. Performs other duties as assigned. Program Requirements Enrolled in an accredited full-time undergraduate or graduate degree program required. There is flexibility regarding hours and program duration based on applicant\u2019s school schedule and availability. Skills/Abilities Excellent written and oral communication skills. Excellent work ethic with the ability to work independently or in a team environment. Ability to adapt to ever-changing environments, risks, and vulnerabilities. Strong computer skills including MS Word, PowerPoint and Excel. Additional Job Description: The ideal candidates for this position are enthusiastic about developing infrastructure and application software for resource constrained systems. Domains include sensor, vehicle and infrastructure systems. This internship will be onsite at Draper\u2019s Cambridge, MA campus, with the ability to occasionally work from home. Qualifications Competency in C/C++ Working knowledge of real-time operating systems Understanding of the product development and engineering project lifecycle (requirements development through Verification and Validation) Experience in RISC-V, ARM, low power processors, embedded Linux, device driver development and software testing a plus. Applicants selected for this position may be required to obtain and maintain a government security clearance. Connect With Draper for Future Opportunities! If you don't find the right posting in our Career Opportunities, you may submit your resume for future consideration. Job Location - City: Cambridge Job Location - State: Massachusetts Job Location - Postal Code: 02139-3563 The US base salary range for this full-time position is $20.00 - $45.00 Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target salaries for the position across all US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Union ranges will be in compliance with the collective bargaining agreement's approved rates by location and role. Your recruiter can share more about the specific salary range for your preferred location during the hiring process. Please note that the compensation details listed in US role postings reflect the base salary only, and does not include bonuses or benefits. Our work is very important to us, but so is our life outside of work. Draper supports many programs to improve work-life balance including workplace flexibility, employee clubs ranging from photography to yoga, health and finance workshops, off site social events and discounts to local museums and cultural activities. If this specific job opportunity and the chance to work at a nationally renowned R&D innovation company appeals to you, apply now www.draper.com/careers . Draper is committed to creating an inclusive environment. We understand the value of inclusivity and its impact on a high-performance culture. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, national origin, veteran status, or genetic information. Draper is committed to providing access, equal opportunity, and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. To request reasonable accommodation, please contact hr@draper.com .",
-        "location": "Cambridge, MA",
-        "platform": "Workday",
-        "posted": "Posted 5 Days Ago",
-        "source_id": "JR003218",
-        "title": "Software Engineering Intern (Summer 2027)",
-        "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
-      },
-      "key": "40b58eb4d3aeb55d6fffd167",
-      "reasons": [
-        "Summer 2027",
-        "device driver",
-        "major metro"
-      ],
-      "score": 67
-    },
-    {
-      "job": {
-        "company": "Skydio",
-        "country_code": "US",
-        "description": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions.\n\nAbout the role:\nAs a member of the Wireless Team, you will work on meaningful projects that will add value to Skydio. You will solve complex, interesting problems and learn from a world-class team of engineers and researchers.\n\n - Video Streaming Enhancements\n   \n   - Work with the team to enhance adaptive bitrate algorithms for video streaming\n   \n   - Study wireless parameters and use the statistics to guarantee smooth video in all environments\n   \n   - Setup test cases and automation to validate the feature\n\n - Automatic frequency selection\n   \n   - Work on algorithms that automatically select a frequency for the drone and docked systems\n   \n   - Characterization of various tools that help in the decision making process\n   \n   - Test and validate the feature across all interference scenarios\n\n - Automation\n   \n   - Develop test automated test frameworks for drones in Python\n   \n   - Integrate test cases to CI/CD pipelines\n   \n   - Identify and analyze test failures with the help of data telemetry upload and extraction\n   \n   - Setup SQL queries in the automation to catch SW and performance bugs\n   \n   - Work with Wireless Systems team to setup KPIs and root cause analysis\n\n - Glass-to-glass Packet Loss Characterization\n   \n   - Instrument the system to capture packet loss across software, hardware, and networking subsystems.\n   \n   - Investigate packet loss behavior through controlled experiments under varied flight and network conditions.\n   \n   - Visualize and interpret results to identify root causes and guide system-level improvements.\n\n - Next gen wireless characterization\n   \n   - Work with the systems team to identify and characterize next gen wireless solutions\n   \n   - Bring up lab environments to help turn data into actionable insights for the radio, firmware, and systems teams\n   \n   - Perform competitive analysis of industry wireless technologies to support product strategy\n\nWhat makes you a good fit:\n\n - Relentless curiosity\n\n - Ability to leverage rock solid fundamentals to create exceptional designs for complicated products\n\n - Passion for end to end understanding of the wireless link and the channel behavior.\n\n - Proficiency in wireless background and theory\n\n - Very strong C/C++/Python SW capabilities\n\nOther qualifications that are a plus, but not required:\n\n - How to use Python for scripting\n\n - Familiarity with embedded HW and low level coding\n\n - Familiarity with wireless chipsets firmware, Driver and kernel code\n\n - Obtaining FAA Part 107 certification within the first 60 days of employment is strongly encouraged for all Skydio employees and required for certain positions.\n\nCompensation: The hourly rate for this position is $47/hr for Undergrad, $53/hr for Graduate students, and $70/hr for PhD students*. Compensation will vary based on factors, including skill level, proficiencies, transferable knowledge, and experience. Interns are eligible to receive the following benefits: Paid vacation time, sick leave, holiday pay and 401K savings plan. This position and all associated benefits are subject to applicable federal, state, and local laws, as well as the Company\u2019s policies and eligibility criteria.\n\n*Compensation for certain positions may vary based on the position\u2019s location.\n\n#LI-ZD1\n\nAt Skydio we believe that diversity drives innovation. We have created a multidisciplinary environment that embraces the power of diverse perspectives to create elegant solutions for complex problems. We are committed to growing our network of people, programs, and resources to nurture an inclusive culture.\n\nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or other characteristics protected by federal, state or local anti-discrimination laws.\n\nFor positions located in the United States of America, Skydio, Inc. uses E-Verify to confirm employment eligibility. To learn more about E-Verify, including your rights and responsibilities, please visit https://www.e-verify.gov/",
-        "location": "San Mateo, California, United States",
-        "platform": "Ashby",
-        "posted": "2026-12-14T19:01:34.606+00:00",
-        "source_id": "2282be30-b1b5-41d5-b0b3-d72215338639",
-        "title": "Wireless Software Engineer Intern - Summer 2027",
-        "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"
-      },
-      "key": "ecc482ac7ffc2e58fdc4d4e2",
-      "reasons": [
-        "Summer 2027",
-        "firmware",
-        "kernel"
-      ],
-      "score": 66
-    }
-  ],
+  "pending": [],
   "seen": [
     "0124a10d720250b57906f0a8",
     "023f3878ee56acb08b65b2ab",
     "02857fb65262ac366f4a7b4c",
     "03faf786e163e92b45374733",
     "048f4c2596e8d5b2dd17c228",
+    "04fb9b077982eb24b2427bc5",
     "06107a9dbcd70b8c168343d5",
     "063789686232ce8a6da4fe44",
     "06e6e0b526b4970b663200b7",
@@ -404,9 +301,11 @@
     "f50c6339e4b14dd765a7f4ca",
     "f56b7f0af2b016cf93231df4",
     "f5a29e6a7e910d2e2dc66eca",
+    "f618c61ba2ec31dd49c32e0c",
     "f66d35b52391628997bd62f4",
     "f7145c407ec897fe2e052a77",
     "f75e32ae73d4909caafdc903",
+    "f77247efa88e2044f8209f19",
     "f95ccfb6e50591992f603376",
     "fab8f1ca722ac339ef35a7c0",
     "fb550801c00140763f1299fa",
