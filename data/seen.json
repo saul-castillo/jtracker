@@ -2,6 +2,49 @@
   "pending": [
     {
       "job": {
+        "company": "Renesas",
+        "country_code": "US",
+        "description": "Summer 2027 Internship - May 24, 2027 - August 13, 2027 This role can be filled in Morrisville, NC. Our Infrastructure Power team is looking for a talented Electrical Engineering student with a strong interest in analog systems, power electronics, and switching voltage regulators to join our System Design team in Austin, Texas. Our team develops industry-leading digital multiphase power management solutions for high-performance computing, AI, and data center applications. This internship provides an opportunity to work on the architecture, modeling, analysis, and characterization of advanced power conversion systems, combining analog power electronics principles with digital control technologies. The selected candidate will work closely with experienced system architects, analog designers, and digital engineers to investigate power converter behavior, evaluate control architectures, and support the development of next-generation digital power controllers. Job Responsibilities Support system-level design, modeling, and characterization of high-performance switching voltage regulators and multiphase DC/DC converters. Analyze power conversion architectures and their behavior under steady-state and dynamic operating conditions. Develop and evaluate models of power stages, including inductors, capacitors, switching devices, and associated parasitics. Support control loop analysis and compensation design, including frequency response, stability, bandwidth, phase margin, and transient performance. Perform system-level simulations to study voltage regulation, load transients, current sharing, ripple, and power conversion efficiency. Investigate interactions between analog power stages, sensing circuits, and digital control algorithms. Develop and improve behavioral models using MATLAB, Python, Verilog, SystemVerilog, or other simulation environments. Assist in translating analog system requirements into digital control and implementation specifications. Support modeling and characterization of current and voltage sensing, filtering, and signal processing functions. Collaborate with digital design and verification engineers to investigate system behavior and validate control algorithms. Document simulation methodologies, design trade-offs, technical findings, and recommendations. Currently pursuing a Bachelor's, Master's, or PhD degree in Electrical Engineering or a related field. Strong academic foundation in analog electronics and circuit analysis. Coursework or project experience in power electronics, switching regulators, or DC/DC converters. Understanding of feedback control theory, transfer functions, frequency response, and stability analysis. Familiarity with circuit simulation or numerical analysis tools such as MATLAB, Simulink, SIMPLIS, PSpice, or LTspice. Basic programming or scripting experience. Strong analytical and problem-solving skills. Ability to communicate technical concepts and work effectively with a multidisciplinary engineering team. Preferred Qualifications Academic, research, or project experience with buck converters, synchronous regulators, or multiphase power conversion systems. Understanding of converter control techniques such as voltage-mode control, current-mode control, or digitally controlled power converters. Experience analyzing loop compensation, Bode plots, phase margin, transient response, and small-signal models. Familiarity with magnetics, inductors, coupled inductors, and switching converter parasitics. Exposure to digital signal processing concepts, ADCs, digital filters, or digitally implemented feedback controllers. Basic knowledge of Verilog or SystemVerilog, including the ability to read RTL or develop simple behavioral models. Familiarity with mixed-signal simulation or system-level modeling environments. Experience with power electronics laboratory equipment such as oscilloscopes, electronic loads, power supplies, and frequency response analyzers. Familiarity with Linux/Unix development environments and Python-based analysis. Learning Opportunities The intern will gain practical experience in the design and analysis of advanced digital power management systems, working at the intersection of analog power electronics, control theory, and digital implementation. The role will provide exposure to next-generation multiphase voltage regulator architectures, control loop development, behavioral modeling, and cross-functional system design activities supporting real semiconductor products. Renesas is an embedded semiconductor solution provider driven by its Purpose, To Make Our Lives Easier . With a global team of over 21,000 engineers and problem solvers in more than 30 countries, we offer the opportunity to work on world\u2011leading technology for Automotive, Industrial, Infrastructure, and IoT, shaping a safer, healthier, greener, and smarter future. At Renesas, TAGIE is our culture, grounded in being Transparent, Agile, Global, Innovative, and Entrepreneurial. It shapes how we work, grow and deliver on our purpose together. This collaborative spirit and mindset drive our semiconductor technology to transform industries and impact millions of lives. We believe in rewarding our employees with a competitive benefits package alongside their salary. More information will be provided during the hiring process. Are you ready to join our team and shape the future with us? Renesas Electronics is an equal opportunity and affirmative action employer, committed to supporting diversity and fostering a work environment free of discrimination on the basis of sex, race, religion, national origin, gender, gender identity, gender expression, age, sexual orientation, military status, veteran status, or any other basis protected by law. For more information, please read our Diversity & Inclusion Statement . Renesas Electronics deals with dual-use technology that is subject to U.S. export controls regulations. Under these regulations it may be necessary for Renesas to obtain U.S. government export license prior to release of technology to certain persons. The decision whether or not to file or pursue an export license application is at the sole discretion of Renesas.",
+        "location": "Morrisville, North Carolina, United States",
+        "platform": "SmartRecruiters",
+        "posted": "2026-12-15T15:19:21.997Z",
+        "source_id": "744000167244609",
+        "title": "Mixed-Signal System Design Intern",
+        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167244609-mixed-signal-system-design-intern"
+      },
+      "key": "07593242bc7532dfc66379e2",
+      "reasons": [
+        "Summer 2027",
+        "mixed-signal",
+        "systemverilog",
+        "verilog",
+        "rtl",
+        "power electronics"
+      ],
+      "score": 93
+    },
+    {
+      "job": {
+        "company": "Marvell",
+        "country_code": "",
+        "description": "",
+        "location": "Santa Clara, CA",
+        "platform": "Workday",
+        "posted": "",
+        "source_id": "/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006",
+        "title": "RTL Design Intern, BS - Summer 2027",
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006"
+      },
+      "key": "1b35cb4dd0e2b8474673abc6",
+      "reasons": [
+        "Summer 2027",
+        "rtl",
+        "major metro"
+      ],
+      "score": 74
+    },
+    {
+      "job": {
         "company": "Siemens EDA",
         "country_code": "",
         "description": "Job ID 531573 Posted since 11-Dec-2026 Organization Digital Industries Field of work Internal Services Company Siemens Industry Software Inc. Experience level Student (Not Yet Graduated) Job type Full-Time temporary Work mode Hybrid (Remote/Office) Employment type Fixed Term Location(s) Santa Clara - California - United States of America",
@@ -70,6 +113,7 @@
     "06107a9dbcd70b8c168343d5",
     "063789686232ce8a6da4fe44",
     "06e6e0b526b4970b663200b7",
+    "07593242bc7532dfc66379e2",
     "0792bced2c2b1e2e5c0ec7e6",
     "08217c2c98e446ba15ba27bd",
     "092e13641222fdbc00498a06",
@@ -93,6 +137,7 @@
     "188d37ef0a459827b93033f3",
     "18f6fee4bee60798324700c3",
     "19df82b9c395bb625b67fbbe",
+    "1b35cb4dd0e2b8474673abc6",
     "1bdde4055da210d76bdb",
     "1e14b06a9c714c7fac7ffe3b",
     "1ed17a44c80da848ea336a6f",
